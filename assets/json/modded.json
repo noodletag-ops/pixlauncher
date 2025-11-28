@@ -33,5 +33,13 @@
        "icon": "./assets/images/icons/starlike.png",
        "link": "./mc/starlikeclient/",
        "active": true
+    },
+    {
+       "title": "EaglyMC",
+       "version": "1.20",
+       "icon": "./assets/images/icons/eaglymc.png",
+       "link": "./mc/eaglymc/",
+       "active": true
     }
  ]
+ 
