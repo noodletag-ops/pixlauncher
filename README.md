@@ -5,17 +5,17 @@
 
 
 
-<hr>
+
 
  ## Versions
  __v1.5__ - 1st release : added EaglyMC
 
- <hr>
+ 
 
 ## Installation
  Play from https://primecoder777.github.io/pixlauncher or download the source code
 
-<hr>
+
 
 ## Features Planned
 
@@ -24,4 +24,3 @@
 - Settings
 - Credits
 
-<hr>
