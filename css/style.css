@@ -7,8 +7,8 @@
 html {
     display: block;
     line-height: 1.5;
-    -webkit-user-select: none;
-    -ms-user-select: none;
+ /*   -webkit-user-select: none;
+    -ms-user-select: none; */
     user-select: none;
     overflow: hidden;
     height: 100%;
