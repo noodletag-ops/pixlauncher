@@ -20,9 +20,9 @@
 ## Features Planned
 
 - Skins
-- Servers screen
 - Settings
 - Credits
+- ~~Servers Screen~~ ✅ Done !
 
 ## Credits
 Based on AmplerLauncher by irv77 and modified by RedFlamz.<br>
