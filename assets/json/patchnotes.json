@@ -1,19 +1,19 @@
 [
     {
-        "title": "TuffClient",
-        "version": "1.12.2",
-        "description": "TuffClient Added",
+        "title": "EaglyMC",
+        "version": "v1.5",
+        "description": "EaglyMC Added",
         "date": "Tuesday, September 30th, 2025",
-        "icon": "mc-icons/tuff.png",
+        "icon": "./assets/images/icon/eaglymc.png",
         "type": "game",
         "notes": []
     },
     {
-        "title": "Eaglercraft Launcher Release",
-        "version": "v1.0.00",
+        "title": "Pix Launcher Release",
+        "version": "v1.0",
         "description": "Boom Realeased",
         "date": "Tuesday, September 30th, 2025",
-        "icon": "logo.png",
+        "icon": "./favicon.ico",
         "type": "site",
         "notes": []
     }
