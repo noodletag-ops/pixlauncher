@@ -541,7 +541,7 @@ hr {
 .patchnotedetails {
     border-top: 0.1vh solid var(--ui-main-light);
     padding: 0.5vw 1vw 1vw;
-    height: -webkit-fill-available;
+    height: 17vh;
     font-size: 1.3vw;
 }
 
