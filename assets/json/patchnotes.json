@@ -2,18 +2,18 @@
     {
         "title": "EaglyMC",
         "version": "v1.5",
-        "description": "EaglyMC Added",
-        "date": "Tuesday, September 30th, 2025",
-        "icon": "./assets/images/icon/eaglymc.png",
+        "description": "EaglyMC modded client added",
+        "date": "27/11/25",
+        "icon": "/assets/images/icon/eaglymc.png",
         "type": "game",
         "notes": []
     },
     {
         "title": "Pix Launcher Release",
         "version": "v1.0",
-        "description": "Boom Realeased",
-        "date": "Tuesday, September 30th, 2025",
-        "icon": "./favicon.ico",
+        "description": "Boom Realease",
+        "date": "15/11/25",
+        "icon": "favicon.ico",
         "type": "site",
         "notes": []
     }
