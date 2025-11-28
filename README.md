@@ -24,3 +24,9 @@
 - Settings
 - Credits
 
+## Credits
+Based on AmplerLauncher by irv77 and modified by RedFlamz.<br>
+Thanks to lax1dude and ayunami2000 for the original eaglercraft.<br>
+Thanks to all clients, mods and packs creator
+
+Technoblade Never Dies
