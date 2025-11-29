@@ -2,9 +2,9 @@
     {
         "title": "EaglyMC",
         "version": "v1.5",
-        "description": "EaglyMC modded client added",
+        "description": "EaglyMC modded client added. Discover an Eaglercraft 1.20 experience !",
         "date": "27/11/25",
-        "icon": "https://primecoder777.github.io/pixlauncher/assets/images/icon/eaglymc.png",
+        "icon": "./assets/images/icons/eaglymc.png",
         "type": "game",
         "notes": []
     },
@@ -13,7 +13,7 @@
         "version": "v1.0",
         "description": "Boom Realease",
         "date": "15/11/25",
-        "icon": "https://primecoder777.github.io/pixlauncher/favicon.ico",
+        "icon": "./favicon.ico",
         "type": "site",
         "notes": []
     }
