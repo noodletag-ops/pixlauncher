@@ -13,7 +13,7 @@
  
 
 ## Installation
- Play from https://primecoder777.github.io/pixlauncher or download the source code
+ Play from https://drakionen.codeberg.page/pixlauncher or download the source code
 
 
 
