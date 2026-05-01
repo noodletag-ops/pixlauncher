@@ -29,7 +29,7 @@ Based on AmplerLauncher by irv77 and modified by RedFlamz.<br>
 Thanks to lax1dude and ayunami2000 for the original eaglercraft.<br>
 Thanks to all clients, mods and packs creator
 
-![Static Badge](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge&link=%23)
+![Static Badge](https://img.shields.io/badge/License-Apache_2.0-blue?style=for-the-badge&link=%23)
 
 
 
