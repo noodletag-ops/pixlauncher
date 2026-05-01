@@ -3,8 +3,8 @@
  Containing some of the best clients all in one place!<br>
  Based on irv77's Ampler Launcher
 
-
-
+> [!warning]
+> You may see this repo mainly commited by an user named "drakionen". This IS my old acc and I did NOT steal this code
 
 
  ## Versions
