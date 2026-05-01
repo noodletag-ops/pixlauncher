@@ -13,7 +13,7 @@
  
 
 ## Installation
- Play from https://drakionen.codeberg.page/pixlauncher or download the source code
+ Play from https://usepix.vercel.app/ or download the source code
 
 
 
